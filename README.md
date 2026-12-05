@@ -35,4 +35,6 @@ The dataset is the cleaned version of the [donateacry corpus](https://github.com
 
 ## Team
 
-- Hamida Humaid (team lead)
+- Hamida Al Mandhari (team lead)
+- Mariya Al Balushi
+- Malak Maher
