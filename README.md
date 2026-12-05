@@ -16,7 +16,11 @@ The five classes are `belly_pain`, `burping`, `discomfort`, `hungry` and `tired`
 | `CSDS4208_Project_Report.docx` | Project report |
 | `CSDS4208_IEEE_Paper.docx` | Paper in IEEE format |
 
-## Running the app
+## Live app
+
+Try it online: https://infant-cry-classification-539ndwddnpmu43h4scd4qx.streamlit.app/
+
+## Running the app locally
 
 ```bash
 pip install -r requirements.txt
